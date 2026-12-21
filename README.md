@@ -147,6 +147,11 @@ Measurement and landmark tools are Desktop features.
 | Binary STL |  Yes   |      —       | Surface shading                                       |
 | Binary PLY |  Yes   |     Yes      | Vertex colors and supported surface information       |
 | GLB / glTF |  Yes   |     Yes      | Vertex colors, materials, and textures when available |
+| VisCore    |   —    |     Yes      | Goldi point colors and available normals              |
+
+For VisCore, open the `.vml` file to see registered sets together. Keep the
+project folders and sidecars together when moving the survey. Open the XML index
+for an unregistered set, or a chunk XML or matching `.ptdata` for one chunk.
 
 STL and PLY files must use a supported binary encoding. Convert text-based STL
 or PLY files to binary before opening them. Appearance support depends on the
